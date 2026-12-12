@@ -1,10 +1,10 @@
-# Achievement record
+# Selected achievement record
 
-This record includes documented accomplishments and clearly identifies their scope. Plans and hoped-for outcomes are not listed as achievements.
-
-| Date | Project or activity | Completed achievement | Evidence status |
+| Date | Project | Documented milestone | Evidence and limits |
 | --- | --- | --- | --- |
-| December 12, 2026 | [TurboDock](projects/turbodock.md) | Submitted a product concept to OnePlus and received a specific support acknowledgment stating that the feedback would be shared with product development. | Original correspondence checked privately; not published. |
-| December 12, 2026 | TurboDock | Followed up professionally to request technical feedback or an engineering discussion. | Sent correspondence checked privately; no engineering discussion confirmed. |
+| December 12, 2026 | [TurboDock](projects/turbodock.md) | Submitted a product concept to OnePlus and received a specific support acknowledgment stating that the feedback would be shared with product development. | Correspondence checked privately. Engineering review is not confirmed. |
+| December 12, 2026 | TurboDock | Followed up professionally to request technical feedback or an engineering discussion. | Sent correspondence checked privately. No engineering discussion confirmed. |
+| 2026 | [Points and Rewards Dashboard](projects/points-dashboard.md) | Initiated and directed an ongoing points-and-rewards software project with AI assistance. | Requirements and iterative development are documented in project conversations and records; no measured user impact claimed. |
+| December 12, 2026 | Points and Rewards Dashboard | Personally made a messaging interface wording change with AI guidance. | A lab record reports the control continued to work after the edit. Verification was AI-assisted and has not been rerun for this portfolio. |
 
-Only TurboDock is documented so far. Other achievements will be added when dates, contributions, outcomes, and supporting evidence are available.
+Only these two projects are included. Proposed features and hoped-for outcomes are not achievements.

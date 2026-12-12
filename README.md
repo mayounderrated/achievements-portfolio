@@ -1,25 +1,29 @@
-# Achievements Portfolio
+# Selected Projects Portfolio
 
-A growing record of projects, achievements, and learning, maintained for future CVs and applications. Each entry describes my contribution, the outcome, and the evidence supporting it.
+Two substantial projects documenting initiative, personal contribution, and progress for future CVs and applications.
 
-## Featured project
+## TurboDock
+**Independent product concept · 2026 · Submitted and acknowledged by support**
 
-### TurboDock · Independent product concept · 2026
+Developed and submitted a product concept to OnePlus. Received a specific support acknowledgment stating that the feedback would be shared with product development, then followed up to request technical feedback.
 
-Developed and submitted a product concept to OnePlus. Received a support response acknowledging the proposal and stating that the feedback would be shared with product development. Followed up to request technical feedback.
+Engineering review, collaboration, and commercial adoption are not confirmed. Technical invention details remain private.
 
-**Current stage:** concept submitted and acknowledged by support. Engineering review and collaboration are not confirmed.
+[Project summary](projects/turbodock.md)
 
-[Read the project summary](projects/turbodock.md)
+## Points and Rewards Dashboard
+**Ongoing software project · 2026 · AI-assisted**
 
-## Explore
+Initiated a dashboard project for tracking activities, points, and rewards. Directed feature requests and iterative improvements as the project expanded into account management and messaging. Personally made a messaging interface wording change; subsequent lab checks recorded that the control continued to work.
 
-- [Achievement record](ACHIEVEMENTS.md) — dated milestones and evidence status
-- [CV summary](CV_SUMMARY.md) — concise wording for future applications
-- [Update policy](UPDATE_POLICY.md) — evidence, privacy, and review requirements
+Implementation and testing received substantial AI assistance. No measured user impact or independent authorship of the full application is claimed.
 
-## Scope
+[Project summary](projects/points-dashboard.md)
 
-This portfolio currently documents TurboDock. Additional projects, awards, competitions, courses, and activities will be added as their details are supplied and checked. The record is not yet a complete list of achievements.
+## Supporting records
 
-Personal identifiers, private correspondence, and undisclosed invention details are excluded. Supporting correspondence is retained privately; it is not independently verifiable from this repository. This is an independent portfolio and does not imply OnePlus affiliation or endorsement.
+- [Achievement record](ACHIEVEMENTS.md)
+- [CV summary](CV_SUMMARY.md)
+- [Update policy](UPDATE_POLICY.md)
+
+This is a selective portfolio. Personal identifiers, private correspondence, user data, and undisclosed invention details are excluded. This portfolio does not imply affiliation with or endorsement by OnePlus.
